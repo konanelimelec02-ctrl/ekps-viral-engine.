@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111111">
+<title>EKPS VIRAL ENGINE AI</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="mark">EKPS</div><div><h1>VIRAL ENGINE AI</h1><p>Laboratoire intelligent de publications Facebook</p></div></header>
+<main>
+<section class="panel">
+<h2>Créer une publication optimisée</h2>
+<label for="topic">Ton sujet ou ton annonce</label>
+<textarea id="topic" rows="5" placeholder="Décris ce que tu veux publier..."></textarea>
+<div class="row">
+<div><label for="audience">Audience</label><select id="audience"><option>Côte d'Ivoire</option><option>Afrique francophone</option><option>International</option></select></div>
+<div><label for="tone">Style</label><select id="tone"><option>Clair et captivant</option><option>Inspirant et motivant</option><option>Professionnel et crédible</option><option>Humoristique</option><option>Éducatif</option></select></div>
+</div>
+<button id="analyze">Analyser et optimiser</button>
+<p id="status" role="status"></p>
+</section>
+<section class="panel hidden" id="result">
+<div class="result-head"><h2>Résultat proposé</h2><span id="score" class="score"></span></div>
+<h3>Accroche</h3><p id="hook"></p>
+<h3>Texte</h3><textarea id="draft" rows="7"></textarea>
+<h3>Mots-clés</h3><div id="keywords" class="chips"></div>
+<h3>Hashtags proposés</h3><div id="hashtags" class="chips"></div>
+<p class="notice" id="note"></p>
+<div class="row actions"><button class="secondary" id="copy">Copier le texte</button><button id="save">Enregistrer dans mon historique</button></div>
+</section>
+<section class="panel">
+<div class="result-head"><h2>Historique des publications</h2><button class="secondary small" id="refresh">Actualiser</button></div>
+<div id="history" class="history">Aucune publication enregistrée.</div>
+</section>
+</main>
+<footer>EK POINT SERVICES · Version initiale 0.1.0 · Le moteur n'achète pas de vues et ne garantit pas la viralité.</footer>
+<script src="/app.js"></script>
+</body></html>

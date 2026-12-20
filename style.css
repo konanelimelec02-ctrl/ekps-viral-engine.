@@ -1,0 +1,11 @@
+:root{font-family:Inter,system-ui,Arial,sans-serif;color:#f5f5f5;background:#101010}
+*{box-sizing:border-box}body{margin:0}header{display:flex;gap:14px;align-items:center;padding:22px max(18px,calc((100% - 900px)/2));background:#191919;border-bottom:2px solid #f5c400}
+.mark{background:#f5c400;color:#111;font-weight:900;padding:13px;border-radius:12px;font-size:20px}h1{font-size:22px;margin:0;color:#ffd21a}header p{margin:4px 0 0;color:#aaa;font-size:13px}
+main{max-width:900px;margin:24px auto;padding:0 16px}.panel{background:#1b1b1b;border:1px solid #333;border-radius:18px;padding:22px;margin-bottom:18px;box-shadow:0 8px 30px #0004}
+h2{font-size:19px;margin:0 0 18px}h3{font-size:14px;color:#ffd21a;margin:18px 0 7px}
+label{display:block;color:#bbb;font-size:13px;margin:12px 0 7px}textarea,select{width:100%;background:#101010;color:#fff;border:1px solid #444;border-radius:10px;padding:12px;font:inherit}textarea:focus,select:focus{outline:2px solid #e9bd00}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}button{border:0;border-radius:10px;background:#f5c400;color:#111;font-weight:800;padding:13px 17px;cursor:pointer;margin-top:16px}button.secondary{background:#333;color:#fff;border:1px solid #555}.small{padding:8px 12px;margin:0}.hidden{display:none}
+#status{color:#ffd21a;font-size:13px}.result-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.score{background:#283b2b;color:#9ef0a9;padding:7px 10px;border-radius:20px;font-size:12px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}.chip{background:#303030;border:1px solid #444;border-radius:20px;padding:6px 10px;font-size:12px}.notice{color:#bbb;font-size:12px;line-height:1.5;margin-top:18px}.actions{grid-template-columns:1fr 1fr}.history-item{border-top:1px solid #333;padding:12px 0}.history-item strong{display:block}.history-item small{color:#aaa}.history-item p{white-space:pre-wrap;color:#ddd;font-size:13px}
+footer{text-align:center;color:#777;font-size:11px;padding:20px}.history{color:#aaa;font-size:13px}
+@media(max-width:600px){.row,.actions{grid-template-columns:1fr}.panel{padding:17px}header{padding:16px}h1{font-size:18px}}
